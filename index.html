@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Zainab Badawada Wala — Engineering Student, Programmer & Web Developer. B.Tech ECS at IIST Indore." />
+  <meta name="author" content="Zainab Badawada Wala" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Zainab Badawada Wala — Portfolio" />
+  <meta property="og:description" content="Engineering Student | Programmer | Web Developer | Tech Enthusiast" />
+  <meta property="og:type" content="website" />
+
+  <title>Zainab Badawada Wala — Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<nav class="nav" id="mainNav" role="navigation" aria-label="Main navigation">
+  <div class="container nav__inner">
+
+    <!-- Logo / name -->    <a href="#hero" class="nav__logo" aria-label="Zainab — back to top">
+      <div class="nav__logo-mark" aria-hidden="true"><span>Z</span></div>
+      <span class="nav__logo-text">Zainab B.W.</span>
+    </a>
+
+    <ul class="nav__menu" role="list">
+      <li><a href="#hero"           class="nav__link" data-section="hero">Home</a></li>
+      <li><a href="#about"          class="nav__link" data-section="about">About</a></li>
+      <li><a href="#skills"         class="nav__link" data-section="skills">Skills</a></li>
+      <li><a href="#projects"       class="nav__link" data-section="projects">Projects</a></li>
+      <li><a href="#education"      class="nav__link" data-section="education">Education</a></li>
+      <li><a href="#certifications" class="nav__link" data-section="certifications">Certifications</a></li>
+      <li><a href="#contact"        class="nav__link" data-section="contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="nav__cta" aria-label="Contact Zainab">Let's Connect</a>
+
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile full-screen menu -->
+<div class="nav__mobile" id="mobileMenu" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+  <ul role="list" style="list-style:none; display:flex; flex-direction:column; align-items:center; gap:0.25rem;">
+    <li><a href="#hero"           class="nav__link" data-section="hero">Home</a></li>
+    <li><a href="#about"          class="nav__link" data-section="about">About</a></li>
+    <li><a href="#skills"         class="nav__link" data-section="skills">Skills</a></li>
+    <li><a href="#projects"       class="nav__link" data-section="projects">Projects</a></li>
+    <li><a href="#education"      class="nav__link" data-section="education">Education</a></li>
+    <li><a href="#certifications" class="nav__link" data-section="certifications">Certifications</a></li>
+    <li><a href="#contact"        class="nav__link" data-section="contact">Contact</a></li>
+  </ul>
+</div>
+
+
+<section id="hero" aria-label="Introduction">
+  <div class="container">
+    <div class="hero__inner">
+
+      <div class="hero__content">
+        <div class="hero__eyebrow reveal">
+          <div class="hero__eyebrow-line" aria-hidden="true"></div>
+          <span class="hero__eyebrow-text">Portfolio 2024</span>
+        </div>
+
+        <h1 class="hero__greeting reveal reveal-delay-1">
+          Hi, I'm <em>Zainab Badawada Wala.</em>
+        </h1>
+
+        <p class="hero__role reveal reveal-delay-2">
+          <span id="heroRole" aria-live="polite">Engineering Student</span>
+          <span class="cursor" aria-hidden="true" style="
+            display:inline-block; width:2px; height:1.1em;
+            background:var(--clr-accent); vertical-align:middle;
+            margin-left:2px; animation:blink 1s step-end infinite;
+          "></span>
+        </p>
+
+        <p class="hero__bio reveal reveal-delay-3">
+          I'm a third-year engineering student passionate about technology, programming
+          and building meaningful digital solutions. I enjoy exploring new technologies,
+          developing projects and continuously improving my technical skills.
+        </p>
+
+        <div class="hero__actions reveal reveal-delay-4">
+          <a href="#projects" class="btn btn-primary">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M1 7h12M7 1l6 6-6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            Explore My Work
+          </a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+
+      <!-- Portrait -->
+      <div class="hero__visual reveal reveal-delay-2">
+        <div class="hero__portrait" role="img" aria-label="Profile photo of Zainab Badawada Wala">
+
+          <div class="hero__portrait-placeholder" aria-hidden="true">
+            <svg viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="36" cy="28" r="14" stroke="currentColor" stroke-width="2"/>
+              <path d="M8 64c0-15.464 12.536-28 28-28s28 12.536 28 28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span>Add your photo here</span>
+          </div>
+
+          <div class="hero__portrait-badge">
+            <span class="dot" aria-hidden="true"></span>
+            <span>Open to Opportunities</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="hero__scroll reveal reveal-delay-5" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0} }
+</style>
+
+
+<section id="about" class="section-pad" aria-labelledby="aboutTitle">
+  <div class="container about__inner">
+
+    <div class="about__body">
+      <span class="section-label reveal">About Me</span>
+      <h2 class="section-title reveal reveal-delay-1" id="aboutTitle">
+        Building with curiosity,<br>one project at a time.
+      </h2>
+      <div class="divider reveal reveal-delay-2" aria-hidden="true"></div>
+
+      <div class="reveal reveal-delay-2">
+        <p>
+          I'm Zainab Badawada Wala, a third-year B.Tech student in Electronics and Computer
+          Science Engineering at Indore Institute of Science and Technology, Indore. My
+          academic journey sits at the intersection of hardware thinking and software
+          building — a combination that shapes how I approach every problem.
+        </p>
+        <p>
+          Programming and web development are where I invest most of my energy outside
+          the classroom. I enjoy turning ideas into working applications, whether that
+          means writing clean HTML and CSS or solving algorithmic challenges in C++.
+          Working on academic projects and participating in hackathons has given me
+          hands-on experience with the full arc of software development — from
+          understanding requirements to delivering a functional solution.
+        </p>
+        <p>
+          I am genuinely curious about emerging technologies — computer vision, smart
+          systems, and AI-assisted applications interest me particularly. I believe that
+          good engineering is as much about asking the right questions as it is about
+          writing the right code.
+        </p>
+        <p>
+          I am actively looking for internship opportunities, collaborative projects and
+          mentorship. I work well in teams, communicate clearly and am always willing to
+          take on the unfamiliar.
+        </p>
+
+        <blockquote class="about__highlight">
+          "The best way to learn is to build — and then build something harder."
+        </blockquote>
+      </div>
+    </div>
+
+    <!-- Stat cards -->
+    <div class="about__stats" role="list" aria-label="Quick facts">
+      <div class="stat-card reveal reveal-delay-1" role="listitem">
+        <div class="stat-card__icon" aria-hidden="true">📚</div>
+        <div class="stat-card__value">3rd</div>
+        <div class="stat-card__label">Year of B.Tech</div>
+      </div>
+      <div class="stat-card reveal reveal-delay-2" role="listitem">
+        <div class="stat-card__icon" aria-hidden="true">💻</div>
+        <div class="stat-card__value">3+</div>
+        <div class="stat-card__label">Projects Built</div>
+      </div>
+      <div class="stat-card reveal reveal-delay-3" role="listitem">
+        <div class="stat-card__icon" aria-hidden="true">🏆</div>
+        <div class="stat-card__value">∞</div>
+        <div class="stat-card__label">Problems to Solve</div>
+      </div>
+      <div class="stat-card reveal reveal-delay-4" role="listitem">
+        <div class="stat-card__icon" aria-hidden="true">🌱</div>
+        <div class="stat-card__value">Always</div>
+        <div class="stat-card__label">Learning Something New</div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="skills" class="section-pad" aria-labelledby="skillsTitle">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Skills &amp; Expertise</span>
+    </div>
+    <h2 class="section-title reveal reveal-delay-1" id="skillsTitle">What I work with</h2>
+    <p class="section-lead reveal reveal-delay-2">
+      A range of programming languages, web technologies and soft skills developed
+      through coursework, projects and self-directed learning.
+    </p>
+
+    <div class="skills__grid">
+
+      <!-- Programming Languages -->
+      <div class="skill-category reveal reveal-delay-1">
+        <div class="skill-category__header">
+          <div class="skill-category__icon purple" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 15l3-3-3-3M9 15h7" stroke="var(--clr-accent)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="skill-category__title">Programming Languages</h3>
+        </div>
+        <ul class="skill-tags" role="list" aria-label="Programming languages">
+          <li class="skill-tag">C</li>
+          <li class="skill-tag">C++</li>
+          <li class="skill-tag">JavaScript</li>
+        </ul>
+      </div>
+
+      <!-- Web Development -->
+      <div class="skill-category reveal reveal-delay-2">
+        <div class="skill-category__header">
+          <div class="skill-category__icon beige" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect x="2" y="3" width="16" height="12" rx="2" stroke="#b08030" stroke-width="1.5"/>
+              <path d="M6 17h8" stroke="#b08030" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="skill-category__title">Web Development</h3>
+        </div>
+        <ul class="skill-tags" role="list" aria-label="Web technologies">
+          <li class="skill-tag">HTML5</li>
+          <li class="skill-tag">CSS3</li>
+          <li class="skill-tag">JavaScript</li>
+          <li class="skill-tag">Responsive Design</li>
+        </ul>
+      </div>
+
+      <!-- Other Skills -->
+      <div class="skill-category reveal reveal-delay-3">
+        <div class="skill-category__header">
+          <div class="skill-category__icon mint" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="10" cy="10" r="7.5" stroke="#2d7a5a" stroke-width="1.5"/>
+              <path d="M7 10l2 2 4-4" stroke="#2d7a5a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="skill-category__title">Professional Skills</h3>
+        </div>
+        <ul class="skill-tags" role="list" aria-label="Professional skills">
+          <li class="skill-tag">Problem Solving</li>
+          <li class="skill-tag">UI/UX Basics</li>
+          <li class="skill-tag">Graphic Designing</li>
+          <li class="skill-tag">Team Collaboration</li>
+          <li class="skill-tag">Communication</li>
+        </ul>
+      </div>
+
+      <!-- Currently learning -->
+      <div class="skill-category reveal reveal-delay-4">
+        <div class="skill-category__header">
+          <div class="skill-category__icon rose" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M10 2v2M10 16v2M4.22 4.22l1.42 1.42M14.36 14.36l1.42 1.42M2 10h2M16 10h2M4.22 15.78l1.42-1.42M14.36 5.64l1.42-1.42" stroke="#c05070" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="10" cy="10" r="3" stroke="#c05070" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <h3 class="skill-category__title">Currently Exploring</h3>
+        </div>
+        <ul class="skill-tags" role="list" aria-label="Currently learning">
+          <li class="skill-tag">Computer Vision</li>
+          <li class="skill-tag">IoT / Sensors</li>
+          <li class="skill-tag">AI / ML Basics</li>
+          <li class="skill-tag">Git &amp; GitHub</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- Tools section -->
+    <div class="skills__tools reveal reveal-delay-2">
+      <h3 class="skills__tools-title">Tools &amp; Technologies</h3>
+      <ul class="skill-tags" role="list" aria-label="Tools and technologies">
+        <li class="skill-tag">VS Code</li>
+        <li class="skill-tag">Git</li>
+        <li class="skill-tag">GitHub</li>
+        <li class="skill-tag">Canva</li>
+        <li class="skill-tag">Figma (basics)</li>
+      </ul>
+      <p class="skills__tools-note" aria-label="Note">// Update this list as your toolkit grows.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<section id="projects" class="section-pad" aria-labelledby="projectsTitle">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Featured Projects</span>
+    </div>
+    <h2 class="section-title reveal reveal-delay-1" id="projectsTitle">Things I've built</h2>
+    <p class="section-lead reveal reveal-delay-2">
+      Academic and personal projects exploring intelligent systems, smart agriculture
+      and civic technology.
+    </p>
+
+    <div class="projects__grid">
+
+      <!-- Project 1 -->
+      <article class="project-card reveal reveal-delay-1" aria-labelledby="proj1Title">
+        <div class="project-card__header">
+          <div class="project-card__header-icon" aria-hidden="true">🪖</div>
+          <span class="project-card__badge">Computer Vision</span>
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__title" id="proj1Title">
+            Smart Helmet Detection &amp; Continuous Monitoring System
+          </h3>
+          <p class="project-card__desc">
+            An intelligent detection system designed to identify whether a person is
+            wearing a helmet using computer vision. The system processes visual input and
+            triggers both visual and audio alerts based on detection results, with
+            potential applications in road safety and construction site monitoring.
+          </p>
+          <ul class="project-card__tags" role="list" aria-label="Technologies used">
+            <li class="project-card__tag">Computer Vision</li>
+            <li class="project-card__tag">Python</li>
+            <li class="project-card__tag">OpenCV</li>
+            <li class="project-card__tag">Alert System</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="https://github.com/ZainabBadawadaWala/helmet-detection" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost" aria-label="View helmet detection project on GitHub">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+              GitHub
+            </a>
+            <a href="#" class="btn btn-sm btn-ghost" aria-label="View live demo of helmet detection project">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Live Demo
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="project-card reveal reveal-delay-2" aria-labelledby="proj2Title">
+        <div class="project-card__header">
+          <div class="project-card__header-icon" aria-hidden="true">🌿</div>
+          <span class="project-card__badge">Smart Agriculture</span>
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__title" id="proj2Title">
+            AgriMind — Smart Irrigation System
+          </h3>
+          <p class="project-card__desc">
+            A smart agriculture solution that uses sensors and embedded technology to
+            monitor soil conditions in real time and support efficient, data-driven
+            irrigation decisions. Designed to reduce water waste while improving
+            crop yield outcomes.
+          </p>
+          <ul class="project-card__tags" role="list" aria-label="Technologies used">
+            <li class="project-card__tag">IoT</li>
+            <li class="project-card__tag">Sensors</li>
+            <li class="project-card__tag">Embedded Systems</li>
+            <li class="project-card__tag">Agriculture</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="https://github.com/ZainabBadawadaWala/agrimind-irrigation" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost" aria-label="View AgriMind project on GitHub">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+              GitHub
+            </a>
+            <a href="#" class="btn btn-sm btn-ghost" aria-label="View AgriMind live demo">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Live Demo
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="project-card reveal reveal-delay-3" aria-labelledby="proj3Title">
+        <div class="project-card__header">
+          <div class="project-card__header-icon" aria-hidden="true">🏙️</div>
+          <span class="project-card__badge">AI · Civic Tech</span>
+        </div>
+        <div class="project-card__body">
+          <h3 class="project-card__title" id="proj3Title">
+            AI-Assisted Civic Hazard Detection &amp; Community Reporting
+          </h3>
+          <p class="project-card__desc">
+            A concept system designed to help citizens identify and report civic issues
+            — such as potholes, waterlogging and garbage — using AI-assisted image
+            analysis. The goal is to make community reporting faster, more accurate
+            and easier to act on for local authorities.
+          </p>
+          <ul class="project-card__tags" role="list" aria-label="Technologies used">
+            <li class="project-card__tag">AI / Image Analysis</li>
+            <li class="project-card__tag">Civic Tech</li>
+            <li class="project-card__tag">Mobile / Web App</li>
+            <li class="project-card__tag">Community</li>
+          </ul>
+          <div class="project-card__links">
+            <a href="https://github.com/ZainabBadawadaWala/civic-hazard-detection" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-ghost" aria-label="View civic hazard detection project on GitHub">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+              GitHub
+            </a>
+            <a href="#" class="btn btn-sm btn-ghost" aria-label="View civic hazard detection demo">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Live Demo
+            </a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="education" class="section-pad" aria-labelledby="educationTitle">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Education</span>
+    </div>
+    <h2 class="section-title reveal reveal-delay-1" id="educationTitle">Academic Background</h2>
+    <p class="section-lead reveal reveal-delay-2">
+      Building a strong technical foundation through rigorous coursework in
+      electronics and computer science.
+    </p>
+
+    <div class="timeline reveal reveal-delay-2" role="list">
+
+      <div class="timeline-item" role="listitem">
+        <div class="timeline-card">
+          <div class="timeline-card__period">2022 — Present</div>
+          <h3 class="timeline-card__title">
+            B.Tech — Electronics and Computer Science (ECS)
+          </h3>
+          <div class="timeline-card__institution">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            Indore Institute of Science and Technology (IIST), Indore
+          </div>
+          <span class="timeline-card__status">
+            <span class="dot" aria-hidden="true"></span>
+            Currently 3rd Year
+          </span>
+          <div class="timeline-card__notes">
+            CGPA: 7.7 / 10 &nbsp;·&nbsp; Active participant in hackathons and technical workshops &nbsp;·&nbsp; Member, departmental project team
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section id="certifications" class="section-pad" aria-labelledby="certsTitle">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Certifications &amp; Achievements</span>
+    </div>
+    <h2 class="section-title reveal reveal-delay-1" id="certsTitle">Beyond the classroom</h2>
+    <p class="section-lead reveal reveal-delay-2">
+      Workshops, hackathons, online courses and developer events that have
+      shaped my learning outside of formal academics.
+    </p>
+
+    <div class="certs__grid">
+
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-card__icon" aria-hidden="true">🏆</div>
+        <div>
+          <div class="cert-card__title">Smart India Hackathon — Participant</div>
+          <div class="cert-card__issuer">Ministry of Education, Government of India</div>
+        </div>
+        <div class="cert-card__year">2023</div>
+        <a href="#" class="cert-card__link" aria-label="View SIH participation certificate">
+          View Certificate
+          <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-card__icon" aria-hidden="true">🌐</div>
+        <div>
+          <div class="cert-card__title">Google Developer Student Clubs — Member</div>
+          <div class="cert-card__issuer">Google Developer Student Clubs (GDSC), IIST</div>
+        </div>
+        <div class="cert-card__year">2023 — 2024</div>
+        <a href="#" class="cert-card__link" aria-label="View GDSC membership certificate">
+          View Certificate
+          <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-3">
+        <div class="cert-card__icon" aria-hidden="true">🎓</div>
+        <div>
+          <div class="cert-card__title">Programming in C &amp; Data Structures</div>
+          <div class="cert-card__issuer">NPTEL — IIT Kharagpur</div>
+        </div>
+        <div class="cert-card__year">2023</div>
+        <a href="#" class="cert-card__link" aria-label="View NPTEL C programming certificate">
+          View Certificate
+          <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-4">
+        <div class="cert-card__icon" aria-hidden="true">💡</div>
+        <div>
+          <div class="cert-card__title">IoT &amp; Embedded Systems Workshop</div>
+          <div class="cert-card__issuer">Indore Institute of Science and Technology</div>
+        </div>
+        <div class="cert-card__year">2023</div>
+        <a href="#" class="cert-card__link" aria-label="View IoT workshop certificate">
+          View Certificate
+          <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-1">
+        <div class="cert-card__icon" aria-hidden="true">🌱</div>
+        <div>
+          <div class="cert-card__title">Responsive Web Design Certification</div>
+          <div class="cert-card__issuer">freeCodeCamp</div>
+        </div>
+        <div class="cert-card__year">2024</div>
+        <a href="#" class="cert-card__link" aria-label="View freeCodeCamp web design certificate">
+          View Certificate
+          <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+      <div class="cert-card reveal reveal-delay-2">
+        <div class="cert-card__icon" aria-hidden="true">🤖</div>
+        <div>
+          <div class="cert-card__title">Introduction to Artificial Intelligence</div>
+          <div class="cert-card__issuer">Coursera — IBM</div>
+        </div>
+        <div class="cert-card__year">2024</div>
+        <a href="#" class="cert-card__link" aria-label="View IBM AI introduction certificate">
+          View Certificate
+          <svg viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M2 10L10 2M4 2h6v6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+
+    </div>
+
+    <div class="certs__add-note reveal">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+      Add your certificate PDF or link by updating the <code>href</code> on each card's "View Certificate" button.
+    </div>
+
+  </div>
+</section>
+
+
+<section id="contact" class="section-pad" aria-labelledby="contactTitle">
+  <div class="container contact__inner">
+
+    <!-- Left: info -->
+    <div class="contact__info">
+      <div class="reveal">
+        <span class="section-label">Get in Touch</span>
+      </div>
+      <h2 class="section-title reveal reveal-delay-1" id="contactTitle">
+        Let's start a<br>conversation.
+      </h2>
+      <div class="divider reveal reveal-delay-2" aria-hidden="true"></div>
+      <p class="section-lead reveal reveal-delay-2">
+        I'm open to internship opportunities, collaborative projects and discussions
+        about technology. Feel free to reach out through any of the channels below.
+      </p>
+
+      <div class="contact__links reveal reveal-delay-3">
+
+        <a href="mailto:zbadawadawala20@gmail.com" class="contact__link-item" aria-label="Send Zainab an email">
+          <div class="contact__link-icon email" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#e05070" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <div class="contact__link-label">Email</div>
+            <div class="contact__link-value">zbadawadawala20@gmail.com</div>
+          </div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/zainab-badawada-wala-b55ab6281" target="_blank" rel="noopener noreferrer" class="contact__link-item" aria-label="Visit Zainab's LinkedIn profile">
+          <div class="contact__link-icon linkedin" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#0077b5" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </div>
+          <div>
+            <div class="contact__link-label">LinkedIn</div>
+            <div class="contact__link-value">linkedin.com/in/zainab-badawada-wala</div>
+          </div>
+        </a>
+
+        <a href="https://github.com/ZainabBadawadaWala" target="_blank" rel="noopener noreferrer" class="contact__link-item" aria-label="Visit Zainab's GitHub profile">
+          <div class="contact__link-icon github" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="#1a1a1a" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+          </div>
+          <div>
+            <div class="contact__link-label">GitHub</div>
+            <div class="contact__link-value">github.com/ZainabBadawadaWala</div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+
+    <!-- Right: form -->
+    <div class="contact__form reveal reveal-delay-2">
+      <h3 class="form__title">Send a message</h3>
+      <p class="form__subtitle">I'll reply within 1–2 working days.</p>
+
+      <form id="contactForm" novalidate aria-label="Contact form">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="contactName" class="form-label">Your Name <span aria-hidden="true">*</span></label>
+            <input
+              type="text"
+              id="contactName"
+              name="name"
+              class="form-input"
+              placeholder="e.g. Priya Sharma"
+              autocomplete="name"
+              aria-required="true"
+              aria-describedby="contactNameError"
+            />
+            <span id="contactNameError" class="form-error" role="alert"></span>
+          </div>
+          <div class="form-group">
+            <label for="contactEmail" class="form-label">Email Address <span aria-hidden="true">*</span></label>
+            <input
+              type="email"
+              id="contactEmail"
+              name="email"
+              class="form-input"
+              placeholder="you@example.com"
+              autocomplete="email"
+              aria-required="true"
+              aria-describedby="contactEmailError"
+            />
+            <span id="contactEmailError" class="form-error" role="alert"></span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="contactSubject" class="form-label">Subject <span aria-hidden="true">*</span></label>
+          <input
+            type="text"
+            id="contactSubject"
+            name="subject"
+            class="form-input"
+            placeholder="Internship Opportunity / Project Collaboration / …"
+            aria-required="true"
+            aria-describedby="contactSubjectError"
+          />
+          <span id="contactSubjectError" class="form-error" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="contactMessage" class="form-label">Message <span aria-hidden="true">*</span></label>
+          <textarea
+            id="contactMessage"
+            name="message"
+            class="form-textarea"
+            placeholder="Write your message here…"
+            rows="5"
+            aria-required="true"
+            aria-describedby="contactMessageError"
+          ></textarea>
+          <span id="contactMessageError" class="form-error" role="alert"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary form-submit">
+          Send Message
+        </button>
+
+        <div id="formSuccess" class="form-success" role="status" aria-live="polite">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          Message sent! Thank you — I'll be in touch soon.
+        </div>
+
+      </form>
+    </div>
+
+  </div>
+</section>
+
+
+<footer role="contentinfo">
+  <div class="container">
+    <div class="footer__inner">
+
+      <div class="footer__brand">
+        <div class="footer__name">Zainab Badawada Wala</div>
+        <div class="footer__tagline">Engineering Student · Programmer · Web Developer</div>
+      </div>
+
+      <nav aria-label="Footer navigation">
+        <ul class="footer__links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer__right">
+        <div class="footer__socials">
+          <a href="mailto:zbadawadawala20@gmail.com" class="footer__social-link" aria-label="Send email to Zainab">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/zainab-badawada-wala-b55ab6281" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Zainab on LinkedIn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://github.com/ZainabBadawadaWala" target="_blank" rel="noopener noreferrer" class="footer__social-link" aria-label="Zainab on GitHub">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+          </a>
+        </div>
+        <div class="footer__copy">&copy; <span id="footerYear"></span> Zainab Badawada Wala</div>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <p class="footer__closing">Designed and developed with creativity and curiosity.</p>
+    </div>
+  </div>
+</footer>
+
+
+<!-- Script -->
+<script src="script.js"></script>
+</body>
+</html>
